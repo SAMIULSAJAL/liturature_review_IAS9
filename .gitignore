@@ -1,0 +1,22 @@
+# macOS / Finder
+.DS_Store
+**/.DS_Store
+
+# Obsidian local workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Temporary/generated files
+*.tmp
+*.log
+~$*
+
+# Python / tooling caches
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local editor settings
+.vscode/
+.idea/

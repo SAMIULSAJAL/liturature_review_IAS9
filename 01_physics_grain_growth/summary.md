@@ -14,6 +14,7 @@ This note stores short summaries of the article PDFs in this folder. The focus i
 | `Gerogia_tech_effect og temperature and stress on grain growth.pdf` | Yang et al., "Decoupling the effects of temperature and stress on grain growth in nanocrystalline Ni films", Acta Materialia, 2026 |
 | `1998-8.pdf` | Gottstein, Molodov and Shvindlerman, "Grain Boundary Migration in Metals: Recent Developments", Interface Science, 1998 |
 | `grain_growth_different_time_scales_barmak_2021.pdf` | Barmak et al., "Grain Growth and the Effect of Different Time Scales", arXiv, 2021 |
+| `grain_boundary_migration_polycrystalline_alpha_fe_xu_2023.pdf` | Xu et al., "Grain boundary migration in polycrystalline alpha-Fe" |
 
 ---
 
@@ -134,6 +135,26 @@ This is useful for explaining why tracking should include time-sequence informat
 
 **Possible slide use:**  
 Use for "time scales and topology matter" or "why sequences are useful" slides.
+
+---
+
+## Xu et al. - Grain Boundary Migration in Polycrystalline alpha-Fe
+
+**Local file:** `grain_boundary_migration_polycrystalline_alpha_fe_xu_2023.pdf`
+
+**Citation:** Zipeng Xu, Yu-Feng Shen, S. Kiana Naghibzadeh, Xiaoyao Peng, Vivekanand Muralikrishnan, S. Maddali, D. Menasche, Amanda R. Krause, Kaushik Dayal, Robert M. Suter and Gregory S. Rohrer, "Grain boundary migration in polycrystalline alpha-Fe".
+
+**Short summary:**  
+This paper uses high-energy X-ray diffraction microscopy to compare the alpha-Fe microstructure before and after annealing at 600 C. The authors measure areas, curvatures, energies, and velocities for about 40,000 grain boundaries. A key result is that boundary velocities are not well correlated with the usual assumed driving-force term based on mean boundary curvature times grain-boundary energy.
+
+**Key physics idea:**  
+Grain-boundary migration can involve both normal motion and lateral area changes. Low-energy boundaries tend to expand while high-energy boundaries shrink, reducing average boundary energy through grain-boundary replacement. This mechanism is not simply curvature driven, so it can disrupt the expected curvature-velocity relationship.
+
+**Useful for thesis:**  
+This is a useful bridge between grain-growth physics and what we may want to measure from images/videos. It supports measuring boundary motion, boundary replacement, and topology/neighborhood changes, not only grain area. It also reinforces the idea that simple curvature-flow assumptions may be too weak for real crystalline microstructures.
+
+**Possible slide use:**  
+Use together with Qiu et al. for "why grain growth is not always curvature flow" and "what people measure: boundary area, curvature, energy, velocity".
 
 ---
 

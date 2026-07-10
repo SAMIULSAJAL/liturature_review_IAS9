@@ -17,7 +17,7 @@ Read these first:
 1. `../01_physics_grain_growth/grain_growth_different_time_scales_barmak_2021.pdf`
 2. `../01_physics_grain_growth/why_grain_growth_not_curvature_flow_qiu_2024.pdf`
 3. `../01_physics_grain_growth/unified_theory_grain_growth_hu_2019.pdf`
-4. `../02_grain_boundary_migration/grain_boundary_migration_polycrystalline_alpha_fe_xu_2023.pdf`
+4. `../01_physics_grain_growth/grain_boundary_migration_polycrystalline_alpha_fe_xu_2023.pdf`
 
 ## Stefan's Questions Mapped To Physics
 

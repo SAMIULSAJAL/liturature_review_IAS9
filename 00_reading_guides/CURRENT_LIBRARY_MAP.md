@@ -34,11 +34,10 @@ Use this folder first for Stefan's physics request.
   - Pages: 18
   - Useful for explaining why simple curvature-driven pictures are incomplete.
 
-## 02 Grain Boundary Migration
-
 - `grain_boundary_migration_polycrystalline_alpha_fe_xu_2023.pdf`
+  - Title from first page: *Grain boundary migration in polycrystalline alpha-Fe*
   - Pages: 33
-  - Useful for boundary migration, mobility, and simulation/measurement ideas.
+  - Useful for boundary migration, mobility, curvature-velocity disagreement, and grain-boundary replacement ideas.
 
 ## 03 TEM Segmentation DL
 

@@ -11,3 +11,15 @@
 - validate only on 3 Mo TEM images
 - Accuracy : 97.2 %, but they didn't mentioned the false positive
 - - assumptions of convex/Voronoi-like grains
+### comments
+- I tried this model, I fed out TEM dataset into their pre-trained model, but the result is not satisfactory, it's doing the over segmentation.
+
+
+## Automated Grain Boundary Detection for Bright-Field Transmission Electron Microscopy Images via U-Net
+
+[[ automated_grain_boundary_detection_tem_unet_patrick_2023.pdf]]
+
+Remarks:
+- most relevant work
+- they have TEM images like us with labeled images
+

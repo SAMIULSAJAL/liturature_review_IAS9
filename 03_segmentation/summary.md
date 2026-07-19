@@ -23,3 +23,11 @@ Remarks:
 - most relevant work
 - they have TEM images like us with labeled images
 
+
+## Automated Grain Boundary (GB) Segmentation and Microstructural Analysis in 347H Stainless Steel Using Deep Learning and Multimodal Microscopy
+
+[[2305.07790v1.pdf]]
+
+- used SEM images as GT
+- overlaid SEM images on TEM images and overlaid mismatch
+- compare different pixel width GB

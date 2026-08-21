@@ -68,6 +68,9 @@ This note is a compact index of the main sources in this vault.
 2. [[03_video_tracking_dl/video_instance_segmentation_survey_xu_2023.pdf|Deep Learning Techniques for Video Instance Segmentation: A Survey]]  
    Authors: Chenhao Xu, Chang-Tsun Li, Yongjian Hu, Chee Peng Lim, Douglas Creighton
 
+3. [[03_video_tracking_dl/Segment and Track Anything for Microscopy.pdf|SAT: Segment and Track Anything for Microscopy]]  
+   Authors: Nabeel Khalid, Mohammadmahdi Koochali, Khola Naseem, Maria Caroprese, Gillian Lovell, Daniel A. Porto, Johan Trygg, Andreas Dengel, Sheraz Ahmed
+
 ## Books And Textbook Sources
 
 1. [[04_books/Materials Science and Engineering An Introduction by William D. Callister, Jr., David G. Rethwish (z-lib.org).pdf|Materials Science and Engineering: An Introduction]]  
